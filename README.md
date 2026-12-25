@@ -14,7 +14,6 @@ I build web applications that help organizations manage day-to-day operations, a
 | [Smart Property Manager](https://github.com/watumwa/smart-property-manager) | Rental operations, tenant billing, collections and reporting |
 | [TaxFlow](https://github.com/watumwa/TaxFlow-) | Retail inventory, sales and VAT-focused accounting |
 | [Mengo Chamber of Commerce](https://github.com/watumwa/mengo) | Institutional website, business directory and investment information |
-| [Waste Management Platform](https://github.com/watumwa/armstrong) | Collection workflows, fleet operations and revenue tracking |
 
 ## Technical toolkit
 
